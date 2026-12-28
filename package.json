@@ -1,0 +1,58 @@
+{
+  "name": "@planckcode/postcss",
+  "version": "0.1.0",
+  "description": "Minimal-byte PostCSS 8 plugins for modern CSS pipelines.",
+  "license": "MIT",
+  "keywords": [
+    "postcss",
+    "postcss-plugin",
+    "css",
+    "fluid",
+    "clamp",
+    "tailwind"
+  ],
+  "homepage": "https://planckcode.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/theplanckcode/postcss.git"
+  },
+  "bugs": {
+    "url": "https://github.com/theplanckcode/postcss/issues"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -b tsconfig.build.json",
+    "clean": "tsc -b --clean tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "pnpm run clean && pnpm run build && pnpm run typecheck && pnpm run test"
+  },
+  "peerDependencies": {
+    "postcss": "^8.0.0"
+  },
+  "devDependencies": {
+    "postcss": "^8.0.0",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "postcss-value-parser": "^4.2.0"
+  }
+}
