@@ -3,6 +3,8 @@
   "version": "0.1.0",
   "description": "Minimal-byte PostCSS 8 plugins for modern CSS pipelines.",
   "license": "MIT",
+  "author": "PlanckCode",
+  "packageManager": "pnpm@12.31.0",
   "keywords": [
     "postcss",
     "postcss-plugin",
@@ -35,6 +37,10 @@
     ".": {
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
+    },
+    "./fluid": {
+      "types": "./dist/fluid/index.d.ts",
+      "import": "./dist/fluid/index.js"
     }
   },
   "scripts": {
