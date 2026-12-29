@@ -9,6 +9,7 @@
     "postcss",
     "postcss-plugin",
     "css",
+    "design-tokens",
     "fluid",
     "clamp",
     "palette",
@@ -40,6 +41,10 @@
     ".": {
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
+    },
+    "./design-tokens": {
+      "types": "./dist/design-tokens/index.d.ts",
+      "import": "./dist/design-tokens/index.js"
     },
     "./fluid": {
       "types": "./dist/fluid/index.d.ts",

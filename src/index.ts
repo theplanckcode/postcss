@@ -1,6 +1,10 @@
 // src/index.ts
 
 export {
+  designTokensPlugin,
+  type DesignTokensPluginOptions,
+} from "./design-tokens/index.js";
+export {
   default as fluidPlugin,
   type FluidPluginOptions,
 } from "./fluid/index.js";
