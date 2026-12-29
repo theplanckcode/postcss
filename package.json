@@ -1,6 +1,6 @@
 {
   "name": "@planckcode/postcss",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Minimal-byte PostCSS 8 plugins for modern CSS pipelines.",
   "license": "MIT",
   "author": "PlanckCode",
