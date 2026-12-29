@@ -5,6 +5,10 @@ export {
   type FluidPluginOptions,
 } from "./fluid/index.js";
 export {
+  lightDarkPlugin,
+  type LightDarkPluginOptions,
+} from "./light-dark/index.js";
+export {
   palettePlugin,
   type PalettePluginOptions,
 } from "./palette/index.js";

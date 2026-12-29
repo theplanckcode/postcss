@@ -12,6 +12,8 @@
     "fluid",
     "clamp",
     "palette",
+    "light-dark",
+    "color-mix",
     "tailwind"
   ],
   "homepage": "https://planckcode.com",
@@ -42,6 +44,10 @@
     "./fluid": {
       "types": "./dist/fluid/index.d.ts",
       "import": "./dist/fluid/index.js"
+    },
+    "./light-dark": {
+      "types": "./dist/light-dark/index.d.ts",
+      "import": "./dist/light-dark/index.js"
     },
     "./palette": {
       "types": "./dist/palette/index.d.ts",
