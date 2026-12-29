@@ -11,6 +11,7 @@
     "css",
     "fluid",
     "clamp",
+    "palette",
     "tailwind"
   ],
   "homepage": "https://planckcode.com",
@@ -41,6 +42,10 @@
     "./fluid": {
       "types": "./dist/fluid/index.d.ts",
       "import": "./dist/fluid/index.js"
+    },
+    "./palette": {
+      "types": "./dist/palette/index.d.ts",
+      "import": "./dist/palette/index.js"
     }
   },
   "scripts": {
